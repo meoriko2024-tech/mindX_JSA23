@@ -1,0 +1,39 @@
+/* Yêu cầu CSS: div chính dùng display grid chia làm 4 cột */
+.grid-container {
+  display: grid;
+  grid-template-columns: repeat(4, 120px);
+  gap: 15px;
+  margin-top: 20px;
+  justify-content: center;
+}
+
+/* Kiểu dáng cho mỗi thẻ card */
+.card {
+  width: 120px;
+  height: 120px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  background-color: #007bff;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Ảnh của thẻ bài */
+.card img {
+  width: 90px;
+  height: 90px;
+  object-fit: contain;
+  display: none; /* Mặc định ẩn ảnh khi chưa lật */
+}
+
+/* Khi lật thẻ */
+.card.flipped {
+  background-color: #ffffff;
+}
+
+.card.flipped img {
+  display: block; /* Hiển thị ảnh khi thẻ được lật */
+}
